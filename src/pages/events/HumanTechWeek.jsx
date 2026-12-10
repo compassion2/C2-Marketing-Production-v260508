@@ -184,10 +184,10 @@ export default function HumanTechWeek() {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/20" />
         <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 w-full">
-          <p className="text-xs font-bold uppercase tracking-widest text-[hsl(var(--golden-light))] mb-3">
+          <p className="text-xs font-bold uppercase tracking-[0.16em] text-[hsl(var(--golden-light))] mb-3">
             May 11–15, 2026 • 2 Embarcadero Center, San Francisco
           </p>
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-4 leading-tight">
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-normal text-white mb-4 leading-tight">
             Schedule + Hub Partners
           </h1>
           <p className="font-body text-white/80 text-lg max-w-2xl mb-6">
@@ -204,7 +204,7 @@ export default function HumanTechWeek() {
             href="https://luma.com/mi8qy9ib"
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-gold px-6 py-3 rounded-md hover:scale-105"
+            className="btn-gold px-6 py-3 rounded-md"
           >
             View on Luma <ExternalLink className="w-4 h-4" />
           </a>
@@ -214,16 +214,16 @@ export default function HumanTechWeek() {
       {/* SESSIONS */}
       <section className="py-24 bg-[hsl(var(--lotus-white))]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <p className="text-xs font-bold uppercase tracking-widest text-[hsl(var(--tara-green))] mb-3">Sessions + Salons</p>
-          <h2 className="font-display text-3xl sm:text-4xl font-bold text-foreground mb-3">The Week's Programming</h2>
+          <p className="text-xs font-bold uppercase tracking-[0.16em] text-[hsl(var(--tara-green))] mb-3">Sessions + Salons</p>
+          <h2 className="font-display text-3xl sm:text-4xl font-normal text-foreground mb-3">The Week's Programming</h2>
           <p className="font-body text-muted-foreground mb-12">Each session is hosted on Luma. Click any card to register.</p>
 
           <div className="space-y-6">
             {sessions.map((session, i) => (
-              <div key={i} className="bg-white border border-[hsl(var(--border))] rounded-2xl overflow-hidden shadow-sm">
+              <div key={i} className="bg-white border border-[hsl(var(--border))] rounded-2xl overflow-hidden">
                 <div className="px-6 py-4 border-b border-[hsl(var(--border))] bg-[hsl(var(--lotus-white))]">
-                  <p className="text-xs font-bold uppercase tracking-widest text-muted-foreground">{session.day}</p>
-                  <h3 className="font-display font-bold text-foreground text-xl mt-1">{session.title}</h3>
+                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-muted-foreground">{session.day}</p>
+                  <h3 className="font-display font-normal text-foreground text-xl mt-1">{session.title}</h3>
                 </div>
                 {session.items.map((item, j) => (
                   <a
@@ -250,7 +250,7 @@ export default function HumanTechWeek() {
                 ))}
                 {session.items.length === 0 && (
                   <div className="px-6 py-5">
-                    <p className="text-sm text-muted-foreground italic">Session details coming soon.</p>
+                    <p className="text-sm text-muted-foreground">Session details coming soon.</p>
                   </div>
                 )}
               </div>
@@ -262,8 +262,8 @@ export default function HumanTechWeek() {
       {/* ECOSYSTEM */}
       <section className="py-24 bg-white">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <p className="text-xs font-bold uppercase tracking-widest text-[hsl(var(--royal-blue))] mb-3">Hosting the Hub</p>
-          <h2 className="font-display text-3xl sm:text-4xl font-bold text-foreground mb-4">The Compassion 2.0 Ecosystem</h2>
+          <p className="text-xs font-bold uppercase tracking-[0.16em] text-[hsl(var(--royal-blue))] mb-3">Hosting the Hub</p>
+          <h2 className="font-display text-3xl sm:text-4xl font-normal text-foreground mb-4">The Compassion 2.0 Ecosystem</h2>
           <p className="font-body text-muted-foreground text-lg mb-12 max-w-2xl">
             Throughout the week we will introduce the Organizational Flourishing Construct and the ROI of Care, launch the High Performance Manager intervention on Flourishingly, and preview Benevolently.
           </p>
@@ -274,10 +274,10 @@ export default function HumanTechWeek() {
                 href={p.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group border border-[hsl(var(--border))] rounded-2xl p-6 hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300 bg-white"
+                className="group border border-[hsl(var(--border))] rounded-2xl p-6 transition-colors bg-white"
               >
                 <img src={p.logo} alt={p.name} className="w-12 h-12 rounded-xl mb-4 object-contain bg-[hsl(var(--lotus-white))] p-1" onError={e => e.target.style.display='none'} />
-                <h3 className="font-display font-bold text-foreground text-lg mb-2 group-hover:text-[hsl(var(--tara-green))] transition-colors">{p.name}</h3>
+                <h3 className="font-display font-normal text-foreground text-lg mb-2 group-hover:text-[hsl(var(--tara-green))] transition-colors">{p.name}</h3>
                 <p className="font-body text-sm text-muted-foreground leading-relaxed">{p.desc}</p>
               </a>
             ))}
@@ -288,8 +288,8 @@ export default function HumanTechWeek() {
       {/* HUB PARTNERS */}
       <section className="py-24 bg-[hsl(var(--lotus-white))]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <p className="text-xs font-bold uppercase tracking-widest text-[hsl(var(--tara-green))] mb-3">Hub Partner Showcase</p>
-          <h2 className="font-display text-3xl sm:text-4xl font-bold text-foreground mb-4">Companies Joining the Hub</h2>
+          <p className="text-xs font-bold uppercase tracking-[0.16em] text-[hsl(var(--tara-green))] mb-3">Hub Partner Showcase</p>
+          <h2 className="font-display text-3xl sm:text-4xl font-normal text-foreground mb-4">Companies Joining the Hub</h2>
           <p className="font-body text-muted-foreground text-lg mb-6 max-w-2xl">
             We are joined throughout the week by companies building at the frontier of human-centered technology, conscious leadership, and flourishing.
           </p>
@@ -297,7 +297,7 @@ export default function HumanTechWeek() {
             href="https://lu.ma/ehl7dg7u"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 border border-[hsl(var(--tara-green))] text-[hsl(var(--tara-green))] font-semibold px-5 py-2.5 rounded-md hover:bg-[hsl(var(--tara-green))] hover:text-white transition-all text-sm mb-12"
+            className="inline-flex items-center gap-2 border border-[hsl(var(--tara-green))] text-[hsl(var(--tara-green))] font-semibold px-5 py-2.5 rounded-md hover:bg-[hsl(var(--tara-green))] hover:text-white transition-colors text-sm mb-12"
           >
             Register for the Partner Showcase on Luma <ExternalLink className="w-4 h-4" />
           </a>
@@ -308,11 +308,11 @@ export default function HumanTechWeek() {
                 href={p.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex gap-4 bg-white border border-[hsl(var(--border))] rounded-2xl p-5 hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300"
+                className="group flex gap-4 bg-white border border-[hsl(var(--border))] rounded-2xl p-5 transition-colors"
               >
                 <img src={p.logo} alt={p.name} className="w-12 h-12 rounded-xl object-contain bg-[hsl(var(--lotus-white))] p-1 shrink-0" onError={e => e.target.style.display='none'} />
                 <div>
-                  <h3 className="font-display font-bold text-foreground text-base mb-1 group-hover:text-[hsl(var(--tara-green))] transition-colors">{p.name}</h3>
+                  <h3 className="font-display font-normal text-foreground text-base mb-1 group-hover:text-[hsl(var(--tara-green))] transition-colors">{p.name}</h3>
                   <p className="font-body text-sm text-muted-foreground leading-relaxed">{p.desc}</p>
                 </div>
               </a>
@@ -324,7 +324,7 @@ export default function HumanTechWeek() {
       {/* DRAWBRIDGE */}
       <section className="py-24 bg-white">
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <p className="text-xs font-bold uppercase tracking-widest text-[hsl(var(--tara-green))] mb-5">Hosted in Partnership With</p>
+          <p className="text-xs font-bold uppercase tracking-[0.16em] text-[hsl(var(--tara-green))] mb-5">Hosted in Partnership With</p>
           <img
             src="https://open-heart-digital.lovable.app/assets/drawbridge-logo.png"
             alt="DrawBridge logo"
@@ -357,15 +357,15 @@ export default function HumanTechWeek() {
       {/* VENUE */}
       <section className="py-24 bg-white">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <p className="text-xs font-bold uppercase tracking-widest text-[hsl(var(--tara-green))] mb-3">The Venue</p>
-          <h2 className="font-display text-3xl sm:text-4xl font-bold text-foreground mb-4">2 Embarcadero Center</h2>
+          <p className="text-xs font-bold uppercase tracking-[0.16em] text-[hsl(var(--tara-green))] mb-3">The Venue</p>
+          <h2 className="font-display text-3xl sm:text-4xl font-normal text-foreground mb-4">2 Embarcadero Center</h2>
           <p className="font-body text-muted-foreground text-lg mb-10 max-w-2xl">
             A working environment and a showcase — built for serious inquiry, real partnership formation, and the translation of research and values into practical frameworks.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {venueImages.map((img, i) => (
               <div key={i} className={`rounded-2xl overflow-hidden ${i === 0 ? "sm:col-span-2 lg:col-span-2 aspect-video" : "aspect-video"}`}>
-                <img src={img.src} alt={img.alt} className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                <img src={img.src} alt={img.alt} className="w-full h-full object-cover transition-transform duration-500" />
               </div>
             ))}
           </div>
@@ -375,7 +375,7 @@ export default function HumanTechWeek() {
       {/* CTA */}
       <section className="py-24 bg-[hsl(var(--lotus-white))]">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="font-display text-3xl sm:text-4xl font-bold text-foreground mb-6">Join us at the Hub</h2>
+          <h2 className="font-display text-3xl sm:text-4xl font-normal text-foreground mb-6">Join us at the Hub</h2>
           <p className="font-body text-muted-foreground text-lg mb-10">
             Register for individual sessions on Luma, request an invitation to the private convening, or start a conversation with us about partnering, sponsoring, or exhibiting in the Hub.
           </p>
@@ -384,7 +384,7 @@ export default function HumanTechWeek() {
               href="https://luma.com/mi8qy9ib"
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-night px-8 py-3 rounded-md hover:scale-105"
+              className="btn-night px-8 py-3 rounded-md"
             >
               View on Luma <ExternalLink className="w-4 h-4" />
             </a>

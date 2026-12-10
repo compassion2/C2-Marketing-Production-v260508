@@ -154,7 +154,7 @@ export default function StartConversation() {
       <div className="min-h-[80vh] flex items-center justify-center hero-gradient">
         <div className="text-center max-w-xl mx-auto px-4">
           <CheckCircle className="w-16 h-16 text-golden-amber mx-auto mb-6" />
-          <h1 className="font-display text-3xl font-bold text-white mb-4">
+          <h1 className="font-display text-3xl font-normal text-white mb-4">
             Thank you for reaching out.
           </h1>
           <p className="font-body text-white/70 text-lg">We'll be in touch soon.</p>
@@ -167,10 +167,9 @@ export default function StartConversation() {
     <div className="font-body">
       {/* HERO */}
       <section className="relative py-28 hero-gradient overflow-hidden">
-        <div className="absolute inset-0 bg-grid-pattern opacity-5" />
         <div className="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="section-label text-golden-light mb-4">Engage</p>
-          <h1 className="font-display text-4xl sm:text-5xl font-bold text-white mb-6">
+          <h1 className="font-display text-4xl sm:text-5xl font-normal text-white mb-6">
             Connect With Us
           </h1>
           <div className="w-16 h-px bg-golden-amber mb-8" />
@@ -185,7 +184,7 @@ export default function StartConversation() {
       {/* FORM */}
       <section className="py-20 bg-muted/30">
         <div className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-white border border-border rounded-xl p-8 shadow-sm">
+          <div className="bg-white border border-border rounded-xl p-8">
             {error && (
               <div className="mb-6 p-4 bg-red-50 border border-crimson-red/30 rounded-lg text-sm text-crimson-red font-body">
                 {error}
@@ -316,7 +315,7 @@ export default function StartConversation() {
               <button
                 type="submit"
                 disabled={submitting}
-                className="btn-night w-full px-6 py-4 rounded-md transition-colors shadow-lg disabled:opacity-60"
+                className="btn-night w-full px-6 py-4 rounded-md transition-colors disabled:opacity-60"
               >
                 {submitting ? "Sending…" : <><span>Send</span><ArrowRight className="w-4 h-4" /></>}
               </button>

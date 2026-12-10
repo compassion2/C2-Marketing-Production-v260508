@@ -7,8 +7,6 @@ export default function Honorarium() {
       {/* HERO */}
       <section className="relative min-h-[50vh] flex items-center justify-center hero-gradient overflow-hidden">
         <div className="absolute inset-0 opacity-20">
-          <div className="absolute top-20 right-20 w-96 h-96 rounded-full bg-[hsl(var(--golden-amber))] blur-3xl" />
-          <div className="absolute bottom-10 left-10 w-64 h-64 rounded-full bg-[hsl(var(--sky-blue))] blur-3xl" />
         </div>
         <div className="container relative z-10 max-w-4xl mx-auto px-4 py-20 md:py-28">
           <div className="text-center space-y-6">
@@ -17,7 +15,7 @@ export default function Honorarium() {
               <span className="text-sm font-medium tracking-[0.2em] uppercase text-[hsl(var(--golden-amber))]">Tribute</span>
               <div className="w-12 h-[2px] bg-[hsl(var(--golden-amber))]" />
             </div>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white">Honorarium</h1>
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-normal text-white">Honorarium</h1>
             <p className="text-lg md:text-xl text-white/80 max-w-2xl mx-auto leading-relaxed">
               A space of gratitude for the pioneers who helped establish compassion as a measurable, trainable human capacity.
             </p>
@@ -38,13 +36,13 @@ export default function Honorarium() {
               <img
                 src="https://med.stanford.edu/news/all-news/2025/09/james-doty-obit/_jcr_content/_cq_featuredimage.coreimg.jpeg/1759250698339/james-doty.jpeg"
                 alt="James R. Doty, M.D."
-                className="w-full rounded-xl object-cover shadow-xl"
+                className="w-full rounded-xl object-cover"
               />
               <p className="text-sm text-muted-foreground text-center">December 1, 1955 – July 17, 2025</p>
             </div>
             <div className="space-y-8">
               <div>
-                <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground mb-2">James R. Doty, M.D.</h2>
+                <h2 className="text-3xl md:text-4xl font-display font-normal text-foreground mb-2">James R. Doty, M.D.</h2>
                 <p className="text-lg text-muted-foreground">FACS, FICS, FAANS</p>
               </div>
               <div className="space-y-5 text-base md:text-lg text-muted-foreground leading-relaxed">
@@ -53,7 +51,7 @@ export default function Honorarium() {
                 <p>His work demonstrated that practices cultivating compassion could physically reshape the brain, reduce inflammation, and enhance emotional regulation.</p>
               </div>
               <div className="pt-6 border-t border-border/50">
-                <h3 className="text-xl font-display font-semibold text-foreground mb-6">Published Works</h3>
+                <h3 className="text-xl font-display font-normal text-foreground mb-6">Published Works</h3>
                 <div className="grid sm:grid-cols-2 gap-6">
                   {[
                     {
@@ -67,8 +65,8 @@ export default function Honorarium() {
                       desc: "A practical guide presenting the neuroscience behind compassion training, offering evidence-based techniques to rewire the brain for greater resilience, connection, and well-being.",
                     },
                   ].map((book) => (
-                    <div key={book.title} className="flex gap-4 p-4 bg-white rounded-xl border border-border/50 shadow-sm">
-                      <img src={book.img} alt={book.title} className="w-24 h-36 object-cover rounded-lg shadow-md flex-shrink-0" />
+                    <div key={book.title} className="flex gap-4 p-4 bg-white rounded-xl border border-border/50">
+                      <img src={book.img} alt={book.title} className="w-24 h-36 object-cover rounded-lg flex-shrink-0" />
                       <div className="space-y-2">
                         <h4 className="font-semibold text-foreground leading-tight">{book.title}</h4>
                         <p className="text-sm text-muted-foreground leading-relaxed">{book.desc}</p>
@@ -85,7 +83,7 @@ export default function Honorarium() {
       {/* CTA */}
       <section className="py-20 bg-gradient-to-b from-[hsl(var(--lotus-white))] to-muted/30">
         <div className="container max-w-3xl mx-auto px-4 text-center space-y-8">
-          <h3 className="text-2xl md:text-3xl font-display font-bold text-foreground">Continue the Legacy</h3>
+          <h3 className="text-2xl md:text-3xl font-display font-normal text-foreground">Continue the Legacy</h3>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
             Honorarium is a living page. Over time, we will add additional individuals who helped establish the scientific, educational, and cultural foundations of compassion.
           </p>
@@ -93,7 +91,7 @@ export default function Honorarium() {
             href="https://ccare.stanford.edu/donate/"
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-night px-8 py-4 rounded-md transition-all hover:scale-105 shadow-lg"
+            className="btn-night px-8 py-4 rounded-md"
           >
             Support Compassion Research at Stanford CCARE
             <ExternalLink className="w-4 h-4" />

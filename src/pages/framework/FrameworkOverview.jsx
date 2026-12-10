@@ -6,11 +6,9 @@ export default function FrameworkOverview() {
     <div className="font-body">
       {/* HERO */}
       <section className="relative py-28 hero-gradient overflow-hidden">
-        <div className="absolute inset-0 bg-grid-pattern opacity-5" />
-        <div className="absolute top-1/4 left-1/3 w-64 h-64 rounded-full bg-night-sky-400/20 blur-3xl" />
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="section-label text-golden-light mb-4">Framework</p>
-          <h1 className="font-display text-4xl sm:text-5xl font-bold text-white mb-6">
+          <h1 className="font-display text-4xl sm:text-5xl font-normal text-white mb-6">
             The Flourishing Construct
           </h1>
           <div className="w-16 h-px bg-golden-amber mx-auto mb-8" />
@@ -22,7 +20,7 @@ export default function FrameworkOverview() {
           <p className="font-body text-white/70 font-semibold mb-8">It is the model your number runs on.</p>
           <p className="font-body text-white/70">Human Resonance, Artificial Intelligence, and Operational Execution—designed as one system.</p>
           <div className="mt-10">
-            <Link to="/engage/start-conversation" className="btn-gold px-6 py-3 rounded-md transition-all hover:scale-105 shadow-lg">
+            <Link to="/engage/start-conversation" className="btn-gold px-6 py-3 rounded-md">
               Start a Strategic Conversation <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -35,7 +33,7 @@ export default function FrameworkOverview() {
           <div className="absolute left-0 top-0 bottom-0 w-1 bg-primary" />
           <div className="pl-8">
             <p className="section-label mb-4">The Design Problem</p>
-            <h2 className="font-display text-3xl font-bold text-foreground mb-6">
+            <h2 className="font-display text-3xl font-normal text-foreground mb-6">
               The Design Assumptions of Modern Organizations Are Breaking
             </h2>
             <p className="font-body text-muted-foreground mb-4">
@@ -68,7 +66,7 @@ export default function FrameworkOverview() {
               ))}
             </div>
             <div className="bg-muted border-l-4 border-foreground p-6 rounded-r-lg">
-              <p className="font-display text-lg font-semibold text-foreground">
+              <p className="font-display text-lg font-normal text-foreground">
                 The result is systemic breakdown: Intelligence fragments, coordination degrades, innovation slows, and execution becomes extractive.
               </p>
             </div>
@@ -81,7 +79,7 @@ export default function FrameworkOverview() {
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <p className="section-label text-golden-light mb-4">The Model</p>
-            <h2 className="font-display text-3xl font-bold text-white mb-4">Three Elements, Designed as One System</h2>
+            <h2 className="font-display text-3xl font-normal text-white mb-4">Three Elements, Designed as One System</h2>
             <p className="font-body text-white/70">They cannot be implemented independently. They only function as a system.</p>
           </div>
           <div className="space-y-6">
@@ -107,12 +105,12 @@ export default function FrameworkOverview() {
             ].map((item, i) => (
               <div key={i} className={`glass-card border-l-4 ${item.border} p-6`}>
                 <div className="flex items-start gap-4">
-                  <div className={`w-12 h-12 ${item.color} rounded-xl flex items-center justify-center font-display font-bold shrink-0`}>
+                  <div className={`w-12 h-12 ${item.color} rounded-xl flex items-center justify-center font-display font-normal shrink-0`}>
                     {item.symbol}
                   </div>
                   <div className="flex-1">
-                    <p className="font-body text-xs text-white/50 uppercase tracking-widest mb-1">{item.label}</p>
-                    <h3 className="font-display text-xl font-bold text-white mb-3">{item.title}</h3>
+                    <p className="font-body text-xs text-white/50 uppercase tracking-[0.16em] mb-1">{item.label}</p>
+                    <h3 className="font-display text-xl font-normal text-white mb-3">{item.title}</h3>
                     <p className="font-body text-white/70 text-sm mb-3">{item.desc}</p>
                     <ul className="space-y-1 mb-4">
                       {item.points.map((p, j) => (
@@ -122,7 +120,7 @@ export default function FrameworkOverview() {
                         </li>
                       ))}
                     </ul>
-                    <p className="font-body text-sm text-white/80 italic border-t border-white/10 pt-3">{item.note}</p>
+                    <p className="font-body text-sm text-white/80 border-t border-white/10 pt-3">{item.note}</p>
                   </div>
                 </div>
               </div>
@@ -131,7 +129,7 @@ export default function FrameworkOverview() {
           <div className="mt-10 text-center">
             <div className="inline-flex items-center gap-4 glass-card px-8 py-4">
               {["Z", "AI", "X"].map((s, i) => (
-                <span key={s} className="flex items-center gap-2 font-display font-bold text-white text-sm">
+                <span key={s} className="flex items-center gap-2 font-display font-normal text-white text-sm">
                   {s}{i < 2 && <span className="text-white/30">+</span>}
                 </span>
               ))}
@@ -145,12 +143,12 @@ export default function FrameworkOverview() {
       <section className="py-20 bg-muted/30">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="section-label mb-4">Applying the Construct</p>
-          <h2 className="font-display text-3xl font-bold text-foreground mb-6">Ready to Apply the Framework?</h2>
+          <h2 className="font-display text-3xl font-normal text-foreground mb-6">Ready to Apply the Framework?</h2>
           <p className="font-body text-muted-foreground mb-8 max-w-2xl mx-auto">
             The Construct is what the Diagnostic measures: every capacity in it maps to a number derived from your own operating and financial data — never from an industry benchmark.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/framework/flourishing-organization" className="btn-night px-6 py-3 rounded-md transition-all hover:scale-105 shadow-lg">
+            <Link to="/framework/flourishing-organization" className="btn-night px-6 py-3 rounded-md">
               What's a Flourishing Organization <ArrowRight className="w-4 h-4" />
             </Link>
             <Link to="/organizational-transformation/orglab-initiative" className="flex items-center gap-2 border border-border text-foreground font-body font-semibold px-6 py-3 rounded-md hover:border-primary/50 transition-colors">

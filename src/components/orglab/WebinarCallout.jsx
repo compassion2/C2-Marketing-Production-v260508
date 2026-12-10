@@ -6,16 +6,16 @@ export default function WebinarCallout() {
     <section className="py-20 bg-white">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <p className="section-label mb-4">Start Here — September 24</p>
-        <h2 className="font-display text-3xl font-bold text-foreground mb-8">
+        <h2 className="font-display text-3xl font-normal text-foreground mb-8">
           Begin with the webinar.
         </h2>
-        <div className="bg-white border-2 border-primary/20 rounded-2xl p-8 shadow-sm">
+        <div className="bg-white border-2 border-primary/20 rounded-2xl p-8">
           <div className="flex items-start gap-4 mb-6">
             <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
               <Calendar className="w-6 h-6 text-primary" />
             </div>
             <div>
-              <h3 className="font-display text-xl font-bold text-foreground mb-1">
+              <h3 className="font-display text-xl font-normal text-foreground mb-1">
                 The Flourishing Age: a new way to design organizations in the age of AI
               </h3>
               <p className="font-body text-sm text-muted-foreground">
