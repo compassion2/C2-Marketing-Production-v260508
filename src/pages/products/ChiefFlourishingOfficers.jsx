@@ -57,10 +57,10 @@ export default function ChiefFlourishingOfficers() {
               "Internal capacity to carry this work forward independently",
             ].map((item, i) => (
               <div key={i} className="glass-card flex items-start gap-3">
-                <span className="w-6 h-6 rounded-full bg-golden-amber/20 text-golden-light flex items-center justify-center text-xs font-bold font-body shrink-0">
+                <span className="w-6 text-xs font-body tabular-nums text-white/50 leading-relaxed shrink-0">
                   {i + 1}
                 </span>
-                <p className="font-body text-white/90 text-sm">{item}</p>
+                <p className="font-body text-white/90 text-base leading-relaxed">{item}</p>
               </div>
             ))}
           </div>
