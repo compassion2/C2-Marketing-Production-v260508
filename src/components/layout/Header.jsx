@@ -53,7 +53,7 @@ const navItems = [
 
 function DropdownMenu({ items, onClose }) {
   return (
-    <div className="absolute top-full left-0 mt-1 w-72 bg-white border border-border rounded-lg shadow-xl py-2 z-50">
+    <div className="absolute top-full left-0 mt-1 w-72 bg-white border border-forest-ink/10 rounded-lg shadow-[0_8px_24px_rgba(18,36,28,0.06)] py-2 z-50">
       {items.map((item) => (
         <Link
           key={item.href}
@@ -94,8 +94,8 @@ export default function Header() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 bg-white transition-all duration-300 ${
-        scrolled ? "shadow-md" : "border-b border-border"
+      className={`fixed top-0 left-0 right-0 z-50 bg-white border-b transition-colors duration-200 ${
+        scrolled ? "border-forest-ink/10" : "border-border"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
