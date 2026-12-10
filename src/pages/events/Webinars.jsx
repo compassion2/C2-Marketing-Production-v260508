@@ -45,17 +45,15 @@ export default function Webinars() {
           ) : (
             <div className="space-y-8">
               {upcoming.map((w, i) => (
-                <div key={i} className="bg-white border-2 border-primary/20 rounded-2xl overflow-hidden">
+                <div key={i} className="border border-forest-ink/10 rounded-lg overflow-hidden">
                   <img src={w.image} alt={w.title} className="w-full" />
                   {(w.date || w.blurb || w.registerHref) && (
                   <div className="p-8">
-                    <div className="flex items-start gap-4 mb-4">
-                      <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
-                        <Calendar className="w-6 h-6 text-primary" />
-                      </div>
+                    <div className="flex items-start gap-3 mb-4">
+                      <Calendar className="w-5 h-5 text-muted-foreground mt-1 shrink-0" strokeWidth={1.5} />
                       <div>
                         <h3 className="font-display text-xl font-normal text-foreground mb-1">{w.title}</h3>
-                        <p className="font-body text-sm font-semibold text-foreground">{w.date}</p>
+                        <p className="font-body text-sm text-foreground">{w.date}</p>
                         <p className="font-body text-sm text-muted-foreground">{w.time}</p>
                       </div>
                     </div>
@@ -63,7 +61,7 @@ export default function Webinars() {
                     <div className="flex flex-wrap items-center gap-4">
                       <a
                         href={w.registerHref}
-                        className="inline-flex items-center gap-2 bg-primary text-white font-body font-semibold px-8 py-4 rounded-md hover:opacity-90 transition-opacity"
+                        className="btn-night px-6 py-3 rounded-md"
                       >
                         Register <ArrowRight className="w-4 h-4" />
                       </a>
