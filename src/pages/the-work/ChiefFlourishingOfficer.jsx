@@ -57,10 +57,10 @@ export default function ChiefFlourishingOfficer() {
               "Internal capacity to carry this work forward independently",
             ].map((item, i) => (
               <div key={i} className="glass-card flex items-start gap-3">
-                <span className="w-6 h-6 rounded-full bg-golden-amber/20 text-golden-light flex items-center justify-center text-xs font-bold font-body shrink-0">
+                <span className="w-6 text-xs font-body tabular-nums text-white/50 leading-relaxed shrink-0">
                   {i + 1}
                 </span>
-                <p className="font-body text-white/90 text-sm">{item}</p>
+                <p className="font-body text-white/90 text-base leading-relaxed">{item}</p>
               </div>
             ))}
           </div>
@@ -72,7 +72,7 @@ export default function ChiefFlourishingOfficer() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="font-display text-2xl font-normal text-foreground mb-6">Explore the CFLO Path</h2>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/engage/start-conversation" className="flex items-center gap-2 bg-primary text-white font-body font-semibold px-6 py-3 rounded-md hover:opacity-90 transition-opacity">
+            <Link to="/engage/start-conversation" className="btn-night px-6 py-3 rounded-md">
               Start a Strategic Conversation <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
