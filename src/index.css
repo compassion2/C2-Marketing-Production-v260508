@@ -157,11 +157,11 @@
   }
   /* Primary action on dark grounds: gold with Forest Ink type. Never white on gold. */
   .btn-gold {
-    @apply inline-flex items-center justify-center gap-2 bg-golden-amber hover:bg-golden-light text-forest-ink font-body font-bold rounded-sm transition-all shadow-lg;
+    @apply inline-flex items-center justify-center gap-2 bg-golden-amber hover:bg-golden-light text-forest-ink font-body font-bold rounded-sm transition-colors;
   }
   /* Primary action on light grounds: night sky fill. */
   .btn-night {
-    @apply inline-flex items-center justify-center gap-2 bg-night-sky hover:bg-night-sky-900 text-lotus-white font-body font-bold rounded-sm transition-all shadow-lg;
+    @apply inline-flex items-center justify-center gap-2 bg-night-sky hover:bg-night-sky-900 text-lotus-white font-body font-bold rounded-sm transition-colors;
   }
 }
 
