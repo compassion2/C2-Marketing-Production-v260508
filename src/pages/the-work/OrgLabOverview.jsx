@@ -47,7 +47,7 @@ export default function OrgLabOverview() {
             The C2 ORGLAB Initiative
           </h1>
           <div className="w-16 h-px bg-golden-amber mb-8" />
-          <p className="font-body text-white/80 text-xl font-semibold mb-6 max-w-2xl">
+          <p className="font-body text-white/90 text-xl mb-6 max-w-2xl">
             Designing the conditions under which your people flourish.
           </p>
           <p className="font-body text-white/70 text-lg max-w-2xl leading-relaxed mb-10">
@@ -62,13 +62,13 @@ export default function OrgLabOverview() {
             </a>
             <Link
               to="/engage/discovery-call"
-              className="btn-gold px-6 py-3 rounded-md"
+              className="inline-flex items-center gap-2 border border-white/20 text-white font-body font-bold px-6 py-3 rounded-md hover:bg-white/[0.06] transition-colors"
             >
-              Schedule a 1:1 Discovery Call <ArrowRight className="w-4 h-4" />
+              Schedule a 1:1 Discovery Call
             </Link>
             <Link
               to="/engage/start-conversation"
-              className="inline-flex items-center gap-2 border border-golden-amber text-golden-amber font-body font-bold px-6 py-3 rounded-md hover:bg-golden-amber hover:text-forest-ink transition-colors"
+              className="inline-flex items-center gap-2 border border-white/20 text-white font-body font-bold px-6 py-3 rounded-md hover:bg-white/[0.06] transition-colors"
             >
               Start a Conversation
             </Link>
@@ -130,7 +130,7 @@ export default function OrgLabOverview() {
           </p>
           <div className="grid sm:grid-cols-3 gap-6 mb-10">
             {lenses.map((l, i) => (
-              <div key={i} className="bg-primary/5 border border-primary/20 rounded-xl p-6">
+              <div key={i} className="bg-muted/30 border border-forest-ink/10 rounded-lg p-6">
                 <h3 className="font-display text-lg font-normal text-foreground mb-3">{l.title}</h3>
                 <p className="font-body text-sm text-muted-foreground leading-relaxed">{l.body}</p>
               </div>
