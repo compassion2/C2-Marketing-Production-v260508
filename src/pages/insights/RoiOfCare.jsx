@@ -39,7 +39,7 @@ export default function RoiOfCare() {
       </section>
 
       {/* BOTTOM CTA */}
-      <section className="py-24 bg-gradient-to-br from-[hsl(var(--tara-green-dark))] via-[hsl(155,80%,15%)] to-[hsl(222,60%,15%)]">
+      <section className="py-24 hero-gradient">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="font-display text-3xl sm:text-4xl font-normal text-white mb-10">
             Want to see what the ROI of Care looks like in your organization?
