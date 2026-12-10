@@ -6,9 +6,10 @@ export default function RoiOfCare() {
     <div className="font-body">
       {/* HERO */}
       <section className="relative py-24 hero-gradient overflow-hidden">
+        <div className="absolute inset-0 bg-grid-pattern opacity-5" />
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="section-label text-golden-light mb-4">Insights · Measurement</p>
-          <h1 className="font-display text-4xl sm:text-5xl font-normal text-white mb-6 leading-tight">
+          <h1 className="font-display text-4xl sm:text-5xl font-bold text-white mb-6 leading-tight">
             The ROI of Care: Measuring the Financial Return of Human Flourishing
           </h1>
           <div className="w-16 h-px bg-golden-amber mb-8" />
@@ -39,14 +40,14 @@ export default function RoiOfCare() {
       </section>
 
       {/* BOTTOM CTA */}
-      <section className="py-24 hero-gradient">
+      <section className="py-24 bg-gradient-to-br from-[hsl(var(--tara-green-dark))] via-[hsl(155,80%,15%)] to-[hsl(222,60%,15%)]">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="font-display text-3xl sm:text-4xl font-normal text-white mb-10">
+          <h2 className="font-display text-3xl sm:text-4xl font-bold text-white mb-10">
             Want to see what the ROI of Care looks like in your organization?
           </h2>
           <Link
             to="/engage/start-conversation"
-            className="btn-gold px-8 py-4 rounded-md"
+            className="btn-gold px-8 py-4 rounded-md transition-all hover:scale-105 shadow-lg"
           >
             Start a Conversation <ArrowRight className="w-4 h-4" />
           </Link>

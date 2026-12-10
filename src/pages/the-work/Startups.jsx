@@ -9,11 +9,12 @@ export default function Startups() {
 
       {/* HERO */}
       <section className="relative py-24 hero-gradient overflow-hidden">
+        <div className="absolute inset-0 bg-grid-pattern opacity-5" />
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <p className="section-label text-golden-light mb-4">Organizational Transformation · Scaling Startups</p>
-              <h1 className="font-display text-4xl sm:text-5xl font-normal text-white mb-6 leading-tight">
+              <h1 className="font-display text-4xl sm:text-5xl font-bold text-white mb-6 leading-tight">
                 Scale the company without fracturing the team that built it.
               </h1>
               <div className="w-16 h-px bg-golden-amber mb-8" />
@@ -35,9 +36,9 @@ export default function Startups() {
       {/* THE PROBLEM */}
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-muted/30 border border-forest-ink/10 p-8 rounded-lg">
+          <div className="bg-muted border-l-4 border-primary p-8 rounded-r-xl">
             <p className="section-label mb-4">The Problem You Already Know</p>
-            <h2 className="font-display text-3xl font-normal text-foreground mb-6">
+            <h2 className="font-display text-3xl font-bold text-foreground mb-6">
               Every stage of growth changes every relationship in the company.
             </h2>
             <p className="font-body text-muted-foreground text-lg leading-relaxed">
@@ -51,24 +52,24 @@ export default function Startups() {
       <section className="py-20 bg-muted/30">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="section-label mb-4">What Changes</p>
-          <h2 className="font-display text-3xl font-normal text-foreground mb-10">
+          <h2 className="font-display text-3xl font-bold text-foreground mb-10">
             Relational infrastructure, engineered and measured.
           </h2>
           <div className="space-y-8">
             <div className="bg-white border border-border rounded-xl p-8">
-              <h3 className="font-display text-xl font-normal text-foreground mb-4">Three lenses on your company</h3>
+              <h3 className="font-display text-xl font-bold text-foreground mb-4">Three lenses on your company</h3>
               <p className="font-body text-muted-foreground text-base leading-relaxed">
                 The 90-day diagnostic maps your <span className="text-foreground font-semibold">Container</span> (structure, decision-making, role clarity), your <span className="text-foreground font-semibold">Invitation</span> (how you bring people in and ask for their best work), and your <span className="text-foreground font-semibold">Field</span> (the relational quality among founders, and between founders and team). Compressed for startup speed. Low lift, immediate visibility.
               </p>
             </div>
             <div className="bg-white border border-border rounded-xl p-8">
-              <h3 className="font-display text-xl font-normal text-foreground mb-4">A number your investors have never seen from a founding team</h3>
+              <h3 className="font-display text-xl font-bold text-foreground mb-4">A number your investors have never seen from a founding team</h3>
               <p className="font-body text-muted-foreground text-base leading-relaxed">
                 In ninety days you hold a live measure of your team's human capacity — derived from your own operating data, never from an industry benchmark — and a clear view of where that capacity creates drag on execution and where it accelerates it. In diligence, a founding team that can show its human capacity on a managed basis, with the instrument to keep the number alive, stands apart. And for your investors, it is the start of something they want across the portfolio: the same measure, in every company's own numbers.
               </p>
             </div>
             <div className="bg-white border border-border rounded-xl p-8">
-              <h3 className="font-display text-xl font-normal text-foreground mb-4">Your cohort: ten scaling startups</h3>
+              <h3 className="font-display text-xl font-bold text-foreground mb-4">Your cohort: ten scaling startups</h3>
               <p className="font-body text-muted-foreground text-base leading-relaxed">
                 You join a mastermind of ten founding teams solving the same structural challenges — part of a collective of thirty organizations across three cohorts — over a two-to-three-year arc. As research collaborators, your company's transformation joins the published evidence base, featuring you. Some seats remain.
               </p>
@@ -82,7 +83,7 @@ export default function Startups() {
       {/* BOTTOM CTA */}
       <section className="py-24 hero-gradient">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="font-display text-3xl sm:text-4xl font-normal text-white mb-10">
+          <h2 className="font-display text-3xl sm:text-4xl font-bold text-white mb-10">
             Your next round will test every relationship in the company.<br className="hidden sm:block" /> Let's make sure they hold.
           </h2>
           <Link

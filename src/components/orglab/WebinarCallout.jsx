@@ -6,14 +6,16 @@ export default function WebinarCallout() {
     <section className="py-20 bg-white">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <p className="section-label mb-4">Start Here — September 24</p>
-        <h2 className="font-display text-3xl font-normal text-foreground mb-8">
+        <h2 className="font-display text-3xl font-bold text-foreground mb-8">
           Begin with the webinar.
         </h2>
-        <div className="border border-forest-ink/10 rounded-lg p-8">
-          <div className="flex items-start gap-3 mb-6">
-            <Calendar className="w-5 h-5 text-muted-foreground mt-1 shrink-0" strokeWidth={1.5} />
+        <div className="bg-white border-2 border-primary/20 rounded-2xl p-8 shadow-sm">
+          <div className="flex items-start gap-4 mb-6">
+            <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
+              <Calendar className="w-6 h-6 text-primary" />
+            </div>
             <div>
-              <h3 className="font-display text-xl font-normal text-foreground mb-1">
+              <h3 className="font-display text-xl font-bold text-foreground mb-1">
                 The Flourishing Age: a new way to design organizations in the age of AI
               </h3>
               <p className="font-body text-sm text-muted-foreground">
@@ -21,14 +23,14 @@ export default function WebinarCallout() {
               </p>
             </div>
           </div>
-          <div className="space-y-1 mb-8 sm:pl-8">
-            <p className="font-body text-sm text-foreground">Thursday, September 24, 2026</p>
+          <div className="space-y-1.5 mb-8 sm:pl-16">
+            <p className="font-body text-sm font-semibold text-foreground">Thursday, September 24, 2026</p>
             <p className="font-body text-sm text-muted-foreground">11:00 AM Pacific / 2:00 PM Eastern · 60 minutes</p>
           </div>
           <div className="flex flex-wrap items-center gap-4">
             <a
               href="https://www.linkedin.com/events/7498088732600852480/"
-              className="btn-night px-6 py-3 rounded-md"
+              className="inline-flex items-center gap-2 bg-primary text-white font-body font-semibold px-8 py-4 rounded-md hover:opacity-90 transition-opacity"
             >
               Register for the Webinar <ArrowRight className="w-4 h-4" />
             </a>

@@ -19,9 +19,10 @@ export default function Webinars() {
 
       {/* HERO */}
       <section className="relative py-24 hero-gradient overflow-hidden">
+        <div className="absolute inset-0 bg-grid-pattern opacity-5" />
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="section-label text-golden-light mb-4">Events</p>
-          <h1 className="font-display text-4xl sm:text-5xl font-normal text-white mb-6 leading-tight">
+          <h1 className="font-display text-4xl sm:text-5xl font-bold text-white mb-6 leading-tight">
             Webinars
           </h1>
           <div className="w-16 h-px bg-golden-amber mb-8" />
@@ -35,7 +36,7 @@ export default function Webinars() {
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="section-label mb-4">Upcoming</p>
-          <h2 className="font-display text-3xl font-normal text-foreground mb-10">
+          <h2 className="font-display text-3xl font-bold text-foreground mb-10">
             Join us live.
           </h2>
           {upcoming.length === 0 ? (
@@ -45,15 +46,17 @@ export default function Webinars() {
           ) : (
             <div className="space-y-8">
               {upcoming.map((w, i) => (
-                <div key={i} className="border border-forest-ink/10 rounded-lg overflow-hidden">
+                <div key={i} className="bg-white border-2 border-primary/20 rounded-2xl overflow-hidden shadow-sm">
                   <img src={w.image} alt={w.title} className="w-full" />
                   {(w.date || w.blurb || w.registerHref) && (
                   <div className="p-8">
-                    <div className="flex items-start gap-3 mb-4">
-                      <Calendar className="w-5 h-5 text-muted-foreground mt-1 shrink-0" strokeWidth={1.5} />
+                    <div className="flex items-start gap-4 mb-4">
+                      <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
+                        <Calendar className="w-6 h-6 text-primary" />
+                      </div>
                       <div>
-                        <h3 className="font-display text-xl font-normal text-foreground mb-1">{w.title}</h3>
-                        <p className="font-body text-sm text-foreground">{w.date}</p>
+                        <h3 className="font-display text-xl font-bold text-foreground mb-1">{w.title}</h3>
+                        <p className="font-body text-sm font-semibold text-foreground">{w.date}</p>
                         <p className="font-body text-sm text-muted-foreground">{w.time}</p>
                       </div>
                     </div>
@@ -61,7 +64,7 @@ export default function Webinars() {
                     <div className="flex flex-wrap items-center gap-4">
                       <a
                         href={w.registerHref}
-                        className="btn-night px-6 py-3 rounded-md"
+                        className="inline-flex items-center gap-2 bg-primary text-white font-body font-semibold px-8 py-4 rounded-md hover:opacity-90 transition-opacity"
                       >
                         Register <ArrowRight className="w-4 h-4" />
                       </a>
@@ -91,7 +94,7 @@ export default function Webinars() {
             <div className="space-y-4">
               {past.map((w, i) => (
                 <div key={i} className="bg-white border border-border rounded-xl p-6">
-                  <h3 className="font-display text-lg font-normal text-foreground mb-1">{w.title}</h3>
+                  <h3 className="font-display text-lg font-bold text-foreground mb-1">{w.title}</h3>
                   <p className="font-body text-sm text-muted-foreground">{w.date}</p>
                 </div>
               ))}
@@ -103,7 +106,7 @@ export default function Webinars() {
       {/* BOTTOM CTA */}
       <section className="py-20 hero-gradient">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="font-display text-3xl font-normal text-white mb-4">
+          <h2 className="font-display text-3xl font-bold text-white mb-4">
             Want the conversation to continue?
           </h2>
           <p className="font-body text-white/80 text-lg mb-8">

@@ -41,13 +41,15 @@ export default function OrgLabOverview() {
 
       {/* HERO */}
       <section className="relative py-28 hero-gradient overflow-hidden">
+        <div className="absolute inset-0 bg-grid-pattern opacity-5" />
+        <div className="absolute top-1/4 right-1/4 w-72 h-72 rounded-full bg-night-sky-400/20 blur-3xl" />
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="section-label text-golden-light mb-4">Organizational Transformation</p>
-          <h1 className="font-display text-4xl sm:text-5xl font-normal text-white mb-6 leading-tight">
+          <h1 className="font-display text-4xl sm:text-5xl font-bold text-white mb-6 leading-tight">
             The C2 ORGLAB Initiative
           </h1>
           <div className="w-16 h-px bg-golden-amber mb-8" />
-          <p className="font-body text-white/90 text-xl mb-6 max-w-2xl">
+          <p className="font-body text-white/80 text-xl font-semibold mb-6 max-w-2xl">
             Designing the conditions under which your people flourish.
           </p>
           <p className="font-body text-white/70 text-lg max-w-2xl leading-relaxed mb-10">
@@ -62,13 +64,13 @@ export default function OrgLabOverview() {
             </a>
             <Link
               to="/engage/discovery-call"
-              className="inline-flex items-center gap-2 border border-white/20 text-white font-body font-bold px-6 py-3 rounded-md hover:bg-white/[0.06] transition-colors"
+              className="btn-gold px-6 py-3 rounded-md"
             >
-              Schedule a 1:1 Discovery Call
+              Schedule a 1:1 Discovery Call <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
               to="/engage/start-conversation"
-              className="inline-flex items-center gap-2 border border-white/20 text-white font-body font-bold px-6 py-3 rounded-md hover:bg-white/[0.06] transition-colors"
+              className="inline-flex items-center gap-2 border border-golden-amber text-golden-amber font-body font-bold px-6 py-3 rounded-md hover:bg-golden-amber hover:text-forest-ink transition-colors"
             >
               Start a Conversation
             </Link>
@@ -80,7 +82,7 @@ export default function OrgLabOverview() {
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="section-label mb-4">Already Underway</p>
-          <h2 className="font-display text-3xl font-normal text-foreground mb-6">
+          <h2 className="font-display text-3xl font-bold text-foreground mb-6">
             Thirty organizations. Three cohorts. One collective.
           </h2>
           <p className="font-body text-muted-foreground text-lg leading-relaxed mb-12">
@@ -88,8 +90,8 @@ export default function OrgLabOverview() {
           </p>
           <div className="grid sm:grid-cols-3 gap-6">
             {cohorts.map((c, i) => (
-              <div key={i} className="flex flex-col bg-white border border-border rounded-xl p-6 hover:border-primary/40 transition-colors">
-                <h3 className="font-display text-lg font-normal text-foreground mb-3">{c.title}</h3>
+              <div key={i} className="flex flex-col bg-white border border-border rounded-xl p-6 hover:border-primary/40 hover:shadow-md transition-all">
+                <h3 className="font-display text-lg font-bold text-foreground mb-3">{c.title}</h3>
                 <p className="font-body text-sm text-muted-foreground leading-relaxed flex-1 mb-5">{c.body}</p>
                 <Link to={c.href} className="inline-flex items-center gap-1 text-sm font-body font-semibold text-primary hover:underline">
                   For Your Organization <ArrowRight className="w-3 h-3" />
@@ -104,7 +106,7 @@ export default function OrgLabOverview() {
       <section className="py-20 bg-muted/30">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="section-label mb-4">Going Slow to Go Fast</p>
-          <h2 className="font-display text-3xl font-normal text-foreground mb-6">
+          <h2 className="font-display text-3xl font-bold text-foreground mb-6">
             Built with visionaries, not rushed to market.
           </h2>
           <div className="space-y-6">
@@ -122,7 +124,7 @@ export default function OrgLabOverview() {
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="section-label mb-4">The Journey</p>
-          <h2 className="font-display text-3xl font-normal text-foreground mb-6">
+          <h2 className="font-display text-3xl font-bold text-foreground mb-6">
             A 90-day diagnostic. A two-to-three-year arc. A community alongside.
           </h2>
           <p className="font-body text-muted-foreground text-lg leading-relaxed mb-10">
@@ -130,8 +132,8 @@ export default function OrgLabOverview() {
           </p>
           <div className="grid sm:grid-cols-3 gap-6 mb-10">
             {lenses.map((l, i) => (
-              <div key={i} className="bg-muted/30 border border-forest-ink/10 rounded-lg p-6">
-                <h3 className="font-display text-lg font-normal text-foreground mb-3">{l.title}</h3>
+              <div key={i} className="bg-primary/5 border border-primary/20 rounded-xl p-6">
+                <h3 className="font-display text-lg font-bold text-foreground mb-3">{l.title}</h3>
                 <p className="font-body text-sm text-muted-foreground leading-relaxed">{l.body}</p>
               </div>
             ))}
@@ -147,7 +149,7 @@ export default function OrgLabOverview() {
       {/* BOTTOM CTA */}
       <section className="py-20 hero-gradient">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="font-display text-3xl font-normal text-white mb-4">
+          <h2 className="font-display text-3xl font-bold text-white mb-4">
             An invitation to visionary leadership.
           </h2>
           <p className="font-body text-white/80 text-lg mb-8">
