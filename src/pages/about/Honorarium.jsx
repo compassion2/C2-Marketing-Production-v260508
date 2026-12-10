@@ -6,14 +6,11 @@ export default function Honorarium() {
     <div className="font-body">
       {/* HERO */}
       <section className="relative min-h-[50vh] flex items-center justify-center hero-gradient overflow-hidden">
-        <div className="absolute inset-0 opacity-20">
-        </div>
         <div className="container relative z-10 max-w-4xl mx-auto px-4 py-20 md:py-28">
           <div className="text-center space-y-6">
             <div className="flex items-center justify-center gap-4">
-              <div className="w-12 h-[2px] bg-[hsl(var(--golden-amber))]" />
-              <span className="text-sm font-medium tracking-[0.2em] uppercase text-[hsl(var(--golden-amber))]">Tribute</span>
-              <div className="w-12 h-[2px] bg-[hsl(var(--golden-amber))]" />
+              <div className="w-12 h-px bg-[hsl(var(--golden-amber))]" />
+              <span className="text-xs font-body font-bold tracking-[0.16em] uppercase text-[hsl(var(--golden-amber))]">Tribute</span>
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-normal text-white">Honorarium</h1>
             <p className="text-lg md:text-xl text-white/80 max-w-2xl mx-auto leading-relaxed">
@@ -24,12 +21,11 @@ export default function Honorarium() {
       </section>
 
       {/* IN MEMORIAM */}
-      <section className="py-20 md:py-28 bg-[hsl(var(--lotus-white))] relative">
-        <div className="absolute top-0 left-0 w-1 h-32 bg-gradient-to-b from-[hsl(var(--tara-green))] to-transparent" />
+      <section className="py-20 md:py-28 bg-[hsl(var(--lotus-white))]">
         <div className="container max-w-5xl mx-auto px-4">
           <div className="flex items-center gap-4 mb-8">
-            <div className="w-12 h-1 bg-[hsl(var(--tara-green))] rounded-full" />
-            <span className="text-sm font-medium text-[hsl(var(--tara-green))] uppercase tracking-wider">In Memoriam</span>
+            <div className="w-12 h-px bg-[hsl(var(--tara-green))]" />
+            <span className="text-xs font-body font-bold text-[hsl(var(--tara-green))] uppercase tracking-[0.16em]">In Memoriam</span>
           </div>
           <div className="grid lg:grid-cols-[320px_1fr] gap-10 items-start">
             <div className="space-y-4">
@@ -65,7 +61,7 @@ export default function Honorarium() {
                       desc: "A practical guide presenting the neuroscience behind compassion training, offering evidence-based techniques to rewire the brain for greater resilience, connection, and well-being.",
                     },
                   ].map((book) => (
-                    <div key={book.title} className="flex gap-4 p-4 bg-white rounded-xl border border-border/50">
+                    <div key={book.title} className="flex gap-4 p-4 rounded-lg border border-forest-ink/10">
                       <img src={book.img} alt={book.title} className="w-24 h-36 object-cover rounded-lg flex-shrink-0" />
                       <div className="space-y-2">
                         <h4 className="font-semibold text-foreground leading-tight">{book.title}</h4>
@@ -81,7 +77,7 @@ export default function Honorarium() {
       </section>
 
       {/* CTA */}
-      <section className="py-20 bg-gradient-to-b from-[hsl(var(--lotus-white))] to-muted/30">
+      <section className="py-20 bg-muted/30">
         <div className="container max-w-3xl mx-auto px-4 text-center space-y-8">
           <h3 className="text-2xl md:text-3xl font-display font-normal text-foreground">Continue the Legacy</h3>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
