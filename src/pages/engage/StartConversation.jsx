@@ -186,7 +186,7 @@ export default function StartConversation() {
         <div className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white border border-border rounded-xl p-8">
             {error && (
-              <div className="mb-6 p-4 bg-red-50 border border-crimson-red/30 rounded-lg text-sm text-crimson-red font-body">
+              <div className="mb-6 p-4 bg-crimson-red/5 border border-crimson-red/30 rounded-lg text-sm text-crimson-red font-body">
                 {error}
               </div>
             )}

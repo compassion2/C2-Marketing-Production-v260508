@@ -167,8 +167,8 @@ export default function HumanTechWeek() {
     <div className="font-body">
 
       {/* EVENT PAST BANNER */}
-      <div className="w-full bg-amber-50 border border-amber-200 rounded-lg p-4 text-center">
-        <p className="text-amber-800 text-sm font-medium">
+      <div className="w-full bg-night-sky-100 border border-forest-ink/10 p-4 text-center">
+        <p className="text-night-sky text-sm">
           This event took place May 11–15, 2026. Thank you to everyone who joined us at 2 Embarcadero Center.{" "}
           <Link to="/community/events-salons" className="underline hover:opacity-80 transition-opacity">
             View upcoming events →
@@ -234,7 +234,7 @@ export default function HumanTechWeek() {
                     className="block px-6 py-5 hover:bg-[hsl(var(--lotus-white))] transition-colors group border-l-2 border-transparent hover:border-[hsl(var(--tara-green))]"
                   >
                     <div className="flex items-start gap-4">
-                      <span className="text-xs font-semibold text-[hsl(var(--tara-green))] mt-1 whitespace-nowrap">{item.time}</span>
+                      <span className="text-xs font-body tabular-nums text-muted-foreground mt-1 whitespace-nowrap">{item.time}</span>
                       <div className="flex-1">
                         <div className="flex items-start justify-between gap-2">
                           <p className="font-body font-semibold text-foreground group-hover:text-[hsl(var(--tara-green))] transition-colors mb-1">{item.title}</p>
@@ -365,7 +365,7 @@ export default function HumanTechWeek() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {venueImages.map((img, i) => (
               <div key={i} className={`rounded-2xl overflow-hidden ${i === 0 ? "sm:col-span-2 lg:col-span-2 aspect-video" : "aspect-video"}`}>
-                <img src={img.src} alt={img.alt} className="w-full h-full object-cover transition-transform duration-500" />
+                <img src={img.src} alt={img.alt} className="w-full h-full object-cover" />
               </div>
             ))}
           </div>

@@ -35,7 +35,7 @@ export default function WomenOwnedSMBs() {
       {/* THE PROBLEM */}
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-muted border-l-4 border-primary p-8 rounded-r-xl">
+          <div className="bg-muted/30 border border-forest-ink/10 p-8 rounded-lg">
             <p className="section-label mb-4">The Problem You Already Know</p>
             <h2 className="font-display text-3xl font-normal text-foreground mb-6">
               Trust doesn't scale automatically.
@@ -82,7 +82,7 @@ export default function WomenOwnedSMBs() {
       {/* APERTURE — open door for owners outside the women's cohort */}
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-muted border-l-4 border-golden-amber p-8 rounded-r-xl">
+          <div className="bg-muted/30 border border-forest-ink/10 p-8 rounded-lg">
             <p className="section-label mb-4">Not a Woman-Owned Business?</p>
             <h2 className="font-display text-2xl sm:text-3xl font-normal text-foreground mb-4">
               The work is identical. The room is what's built for women.

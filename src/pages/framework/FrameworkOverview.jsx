@@ -30,8 +30,7 @@ export default function FrameworkOverview() {
       {/* DESIGN PROBLEM */}
       <section className="py-20 bg-white">
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="absolute left-0 top-0 bottom-0 w-1 bg-primary" />
-          <div className="pl-8">
+          <div>
             <p className="section-label mb-4">The Design Problem</p>
             <h2 className="font-display text-3xl font-normal text-foreground mb-6">
               The Design Assumptions of Modern Organizations Are Breaking
@@ -59,14 +58,14 @@ export default function FrameworkOverview() {
                 "Operational optimization that increases speed while eroding trust",
                 "AI adoption that adds tools but increases fragmentation",
               ].map((item, i) => (
-                <div key={i} className="flex items-center gap-3 p-3 border border-crimson-red/20 rounded-lg bg-red-50/50">
-                  <span className="w-2 h-2 rounded-full bg-crimson-red shrink-0" />
+                <div key={i} className="flex items-center gap-3 p-3 border border-forest-ink/10 rounded-lg">
+                  <span className="w-1.5 h-1.5 rounded-full bg-crimson-red shrink-0" />
                   <p className="font-body text-sm text-foreground">{item}</p>
                 </div>
               ))}
             </div>
-            <div className="bg-muted border-l-4 border-foreground p-6 rounded-r-lg">
-              <p className="font-display text-lg font-normal text-foreground">
+            <div className="bg-muted/30 border border-forest-ink/10 p-6 rounded-lg">
+              <p className="font-display text-xl font-normal text-foreground leading-snug">
                 The result is systemic breakdown: Intelligence fragments, coordination degrades, innovation slows, and execution becomes extractive.
               </p>
             </div>
@@ -103,9 +102,9 @@ export default function FrameworkOverview() {
                 note: "Execution compounds only when it is fed by coherent human intelligence and accelerated by learning systems.",
               },
             ].map((item, i) => (
-              <div key={i} className={`glass-card border-l-4 ${item.border} p-6`}>
+              <div key={i} className="glass-card p-6">
                 <div className="flex items-start gap-4">
-                  <div className={`w-12 h-12 ${item.color} rounded-xl flex items-center justify-center font-display font-normal shrink-0`}>
+                  <div className={`w-12 h-12 ${item.color} rounded-sm flex items-center justify-center font-display font-semibold shrink-0`}>
                     {item.symbol}
                   </div>
                   <div className="flex-1">
@@ -120,7 +119,7 @@ export default function FrameworkOverview() {
                         </li>
                       ))}
                     </ul>
-                    <p className="font-body text-sm text-white/80 border-t border-white/10 pt-3">{item.note}</p>
+                    <p className="font-body text-sm text-white/90 border-t border-white/10 pt-3">{item.note}</p>
                   </div>
                 </div>
               </div>
@@ -129,7 +128,7 @@ export default function FrameworkOverview() {
           <div className="mt-10 text-center">
             <div className="inline-flex items-center gap-4 glass-card px-8 py-4">
               {["Z", "AI", "X"].map((s, i) => (
-                <span key={s} className="flex items-center gap-2 font-display font-normal text-white text-sm">
+                <span key={s} className="flex items-center gap-2 font-display text-white text-base">
                   {s}{i < 2 && <span className="text-white/30">+</span>}
                 </span>
               ))}
@@ -151,11 +150,13 @@ export default function FrameworkOverview() {
             <Link to="/framework/flourishing-organization" className="btn-night px-6 py-3 rounded-md">
               What's a Flourishing Organization <ArrowRight className="w-4 h-4" />
             </Link>
-            <Link to="/organizational-transformation/orglab-initiative" className="flex items-center gap-2 border border-border text-foreground font-body font-semibold px-6 py-3 rounded-md hover:border-primary/50 transition-colors">
-              See How the Framework Is Applied
-            </Link>
-            <Link to="/engage/start-conversation" className="flex items-center gap-2 border border-border text-foreground font-body font-semibold px-6 py-3 rounded-md hover:border-primary/50 transition-colors">
+            <Link to="/engage/start-conversation" className="flex items-center gap-2 border border-forest-ink/20 text-foreground font-body font-bold px-6 py-3 rounded-md hover:bg-muted transition-colors">
               Start a Strategic Conversation
+            </Link>
+          </div>
+          <div className="mt-6">
+            <Link to="/organizational-transformation/orglab-initiative" className="inline-flex items-center gap-1 text-sm font-body text-primary hover:underline">
+              See how the framework is applied <ArrowRight className="w-3 h-3" />
             </Link>
           </div>
         </div>
